@@ -1,2 +1,0 @@
-# Portfolio-Noura
-ملف اعمالي
